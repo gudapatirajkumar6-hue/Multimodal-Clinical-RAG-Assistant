@@ -1,0 +1,95 @@
+==================================================
+        SkyLens AI - Environment Versions
+==================================================
+
+Project Name:
+SkyLens AI – Multimodal Retrieval & Reasoning Platform
+
+Author:
+Raj Kumar Gudapati
+
+==================================================
+🐍 Python Environment
+==================================================
+
+Python Version:
+3.12.11
+
+Virtual Environment:
+Enabled
+
+==================================================
+📦 Core Library Versions
+==================================================
+
+PyTorch                     : 2.8.0+cu128
+TorchVision                 : 0.23.0+cu128
+Transformers                : 4.57.0
+SentenceTransformers        : 5.1.1
+ChromaDB                    : 1.1.1
+NumPy                       : 1.26.4
+Pillow                      : 11.3.0
+tqdm                        : 4.67.1
+loguru                      : 0.7.3
+
+==================================================
+🧠 Multimodal & AI Libraries
+==================================================
+
+OpenCLIP Torch              : 3.2.0
+Accelerate                  : Installed
+BitsAndBytes                : Installed
+SafeTensors                 : Installed
+Ollama                      : 0.6.0
+
+==================================================
+🖥️ UI & Application Frameworks
+==================================================
+
+Streamlit                   : 1.50.0
+
+==================================================
+⚡ GPU & CUDA Configuration
+==================================================
+
+CUDA Version                : 12.8
+GPU Detected                : NVIDIA L4
+
+GPU Runtime                 : Enabled
+4-bit Quantization          : Supported
+Mixed Precision             : Enabled
+
+==================================================
+📥 Installed Runtime Packages
+==================================================
+
+pip install transformers accelerate bitsandbytes safetensors pillow
+
+==================================================
+🔍 Environment Validation Status
+==================================================
+
+✅ PyTorch GPU Support Verified
+✅ CUDA Runtime Available
+✅ Streamlit Installed
+✅ Vector Database Dependencies Ready
+✅ Quantization Libraries Available
+✅ Embedding Libraries Configured
+✅ Multimodal Runtime Ready
+
+==================================================
+🚀 System Status
+==================================================
+
+SkyLens AI environment setup completed successfully.
+
+System ready for:
+
+• Embedding Generation
+• Vector Database Indexing
+• Hybrid Retrieval
+• Multimodal Inference
+• Streamlit Deployment
+• GPU Accelerated Processing
+
+==================================================

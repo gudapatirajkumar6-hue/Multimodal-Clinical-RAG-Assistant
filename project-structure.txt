@@ -1,0 +1,138 @@
+SkyLens-AI/
+│
+├── README.md                          # 📖 Project Documentation
+├── requirements.txt                   # 📦 Python Dependencies
+├── exact_version.txt                  # 🔖 Package & CUDA Versions
+├── .gitignore                         # 🚫 Ignored Files
+│
+├── assets/
+│   ├── architecture.png               # 🖼️ System Architecture Diagram
+│   ├── dashboard_preview.png          # 📊 UI Screenshot
+│   └── thumbnail.png                  # 🧠 Project Thumbnail
+│
+├── input_data/
+│   ├── enterprise_docs/
+│   │   ├── structured_output.jsonl
+│   │   ├── figures/
+│   │   │   ├── image_001.jpg
+│   │   │   ├── image_002.jpg
+│   │   │   └── ...
+│   │
+│   ├── technical_manuals/
+│   │   ├── structured_output.jsonl
+│   │   ├── diagrams/
+│   │   │   ├── workflow_001.png
+│   │   │   ├── workflow_002.png
+│   │   │   └── ...
+│   │
+│   └── knowledge_base/
+│       ├── structured_output.jsonl
+│       ├── screenshots/
+│       │   ├── screen_001.png
+│       │   ├── screen_002.png
+│       │   └── ...
+│
+├── model_cache/
+│   ├── embeddings/
+│   │   ├── all-MiniLM-L6-v2/
+│   │   └── openclip-vit-b32/
+│   │
+│   └── llm/
+│       └── idefics2-8b/
+│
+├── models/
+│   └── multimodal/
+│       └── models--HuggingFaceM4--idefics2-8b
+│
+├── output_db/
+│   ├── chroma.sqlite3
+│   │
+│   ├── vector_index_01/
+│   │   ├── data_level0.bin
+│   │   ├── header.bin
+│   │   ├── index_metadata.pickle
+│   │   ├── length.bin
+│   │   └── link_lists.bin
+│   │
+│   └── vector_index_02/
+│       ├── data_level0.bin
+│       ├── header.bin
+│       ├── index_metadata.pickle
+│       ├── length.bin
+│       └── link_lists.bin
+│
+├── logs/
+│   ├── application.log
+│   ├── retrieval.log
+│   └── inference.log
+│
+├── notebooks/
+│   ├── embedding_experiments.ipynb
+│   ├── retrieval_testing.ipynb
+│   └── multimodal_evaluation.ipynb
+│
+├── scripts/
+│   │
+│   ├── app.py                         # 🚀 Main Application Entry
+│   ├── streamlit_app.py               # 🖥️ Streamlit Dashboard
+│   ├── inference_service.py           # 🧠 Multimodal Inference Engine
+│   ├── multimodal_pipeline.py         # 🔄 End-to-End AI Pipeline
+│   ├── retrieval_engine.py            # 🔍 Vector Retrieval Logic
+│   ├── embed_data.py                  # 📥 Embedding Generator
+│   ├── validate_db.py                 # ✅ Vector DB Validator
+│   ├── vector_validator.py            # 🧪 Embedding Validation
+│   ├── check_versions.py              # ⚙️ CUDA & Dependency Check
+│   ├── download_models.py             # ⬇️ Model Downloader
+│   ├── image_processor.py             # 🖼️ Image Preprocessing
+│   ├── text_processor.py              # 📄 Text Chunking & Cleaning
+│   ├── metadata_handler.py            # 🏷️ Metadata Management
+│   ├── chroma_manager.py              # 🗂️ ChromaDB Operations
+│   ├── gpu_monitor.py                 # 📊 GPU Utilization Tracking
+│   ├── quantization_loader.py         # ⚡ 4-bit Quantization Loader
+│   ├── config.py                      # 🔧 Application Configuration
+│   │
+│   ├── sessions/
+│   │   ├── session_001.json
+│   │   ├── session_002.json
+│   │   └── ...
+│   │
+│   └── tests/
+│       ├── test_chroma_query.py
+│       ├── test_embeddings.py
+│       ├── test_inference.py
+│       ├── test_multimodal_pipeline.py
+│       └── test_vector_search.py
+│
+├── api/
+│   ├── routes/
+│   │   ├── retrieval_routes.py
+│   │   ├── inference_routes.py
+│   │   └── healthcheck_routes.py
+│   │
+│   ├── middleware/
+│   │   ├── auth_middleware.py
+│   │   └── logging_middleware.py
+│   │
+│   └── main.py                        # 🌐 FastAPI Entry Point
+│
+├── docker/
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│   └── .dockerignore
+│
+├── deployment/
+│   ├── kubernetes/
+│   │   ├── deployment.yaml
+│   │   ├── service.yaml
+│   │   └── ingress.yaml
+│   │
+│   └── terraform/
+│       ├── main.tf
+│       ├── variables.tf
+│       └── outputs.tf
+│
+└── docs/
+    ├── architecture.md
+    ├── deployment_guide.md
+    ├── api_reference.md
+    └── troubleshooting.md
