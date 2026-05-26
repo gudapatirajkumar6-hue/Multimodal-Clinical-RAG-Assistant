@@ -1,5 +1,9 @@
 # SkyLens AI – Multimodal Retrieval & Reasoning Platform
 
+
+
+![SkyLens AI Banner](https://raw.githubusercontent.com/gudapatirajkumar6-hue/Multimodal-Clinical-RAG-Assistant/main/assets/Project%20Thumbnail.png)
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![LLM](https://img.shields.io/badge/LLM-IDEFICS2--8B-purple)
 ![VectorDB](https://img.shields.io/badge/Database-ChromaDB-green)
